@@ -109,4 +109,3 @@ Data type: `Integer[0]`
 Interval in seconds between each polls to the UPS.
 
 Default value: `60`
-
